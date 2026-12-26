@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102d3a">
+  <meta name="description" content="Guyway Travel Services helps you arrange flights, hotels, car rentals, cruises and excursions at your destination.">
+  <title>Guyway Travel Services | Your Journey, Made Easier</title>
+  <style>
+    :root{--navy:#102d3a;--teal:#087e83;--aqua:#dff4ef;--gold:#e9b765;--ink:#19313a;--muted:#61747a;--paper:#fbfaf6;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:rgba(251,250,246,.94);backdrop-filter:blur(12px);border-bottom:1px solid #e8e8df}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{display:flex;align-items:center;gap:11px;font-weight:850;letter-spacing:.02em;color:var(--navy);font-size:1.15rem}.mark{width:39px;height:39px;border-radius:12px;background:var(--teal);display:grid;place-items:center;color:white;font-size:1.2rem}
+    nav{display:flex;align-items:center;gap:28px;font-size:.93rem;color:#40565d}nav a:hover{color:var(--teal)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;border-radius:999px;padding:12px 20px;background:var(--teal);color:white;font-weight:750;border:0;cursor:pointer}.nav-cta:hover,.btn:hover{background:#06666b}
+    .hero{position:relative;overflow:hidden;background:var(--navy);color:white;padding:92px 0 100px}.hero:before{content:"";position:absolute;width:620px;height:620px;border-radius:50%;right:-120px;top:-280px;background:radial-gradient(circle at 35% 65%,#49b8a7 0,#187d82 35%,#174a59 70%,transparent 71%);opacity:.8}.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid rgba(255,255,255,.16);border-radius:50%;right:8%;bottom:-330px}
+    .hero-inner{position:relative;z-index:1;max-width:720px}.eyebrow{color:#a8ded3;text-transform:uppercase;letter-spacing:.18em;font-size:.75rem;font-weight:800}.hero h1{font-size:clamp(2.7rem,6vw,5rem);line-height:1.04;letter-spacing:-.045em;margin:18px 0 22px;max-width:760px}.hero p{font-size:1.13rem;color:#d6e4e5;max-width:590px;margin:0 0 30px}.hero .btn{background:var(--gold);color:#26353a;padding:14px 23px}.hero .btn:hover{background:#f2ca88}.hero-note{display:flex;gap:12px;align-items:center;margin-top:42px;color:#c4d9d9;font-size:.9rem}.hero-note span{display:inline-block;width:34px;height:1px;background:var(--gold)}
+    section{padding:82px 0}.section-kicker{color:var(--teal);font-size:.75rem;font-weight:850;letter-spacing:.16em;text-transform:uppercase}.section-heading{font-size:clamp(2rem,4vw,3rem);letter-spacing:-.035em;line-height:1.12;color:var(--navy);margin:12px 0 15px}.intro{max-width:650px;color:var(--muted);font-size:1.05rem}
+    .services{display:grid;grid-template-columns:repeat(5,1fr);gap:15px;margin-top:38px}.service{background:white;border:1px solid #e8ece7;border-radius:18px;padding:24px 19px;min-height:190px;box-shadow:0 8px 28px rgba(16,45,58,.045);transition:transform .2s,box-shadow .2s}.service:hover{transform:translateY(-5px);box-shadow:0 16px 35px rgba(16,45,58,.1)}.service-icon{width:48px;height:48px;border-radius:14px;background:var(--aqua);display:grid;place-items:center;font-size:1.45rem;margin-bottom:18px}.service h3{margin:0 0 7px;color:var(--navy);font-size:1.05rem}.service p{margin:0;color:var(--muted);font-size:.9rem}
+    .band{background:#edf5f1}.split{display:grid;grid-template-columns:1fr 1fr;gap:65px;align-items:center}.feature-panel{background:var(--navy);color:white;border-radius:26px;padding:38px;position:relative;overflow:hidden;min-height:300px;display:flex;flex-direction:column;justify-content:flex-end}.feature-panel:before{content:"";position:absolute;width:300px;height:300px;border-radius:50%;right:-60px;top:-90px;background:radial-gradient(circle at 35% 35%,#78c9b7,#187e83 55%,#174b5a 75%)}.feature-panel:after{content:"✦";position:absolute;right:70px;top:48px;color:#f5d49b;font-size:2.3rem}.feature-panel>*{position:relative}.feature-panel strong{font-size:1.8rem;line-height:1.2;max-width:330px}.feature-panel small{color:#c6dada;margin-top:12px}.checklist{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:13px}.checklist li{display:flex;gap:12px;align-items:flex-start;color:#455b61}.check{color:var(--teal);font-weight:900}
+    .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:35px}.step{border-top:2px solid #c5e2d9;padding-top:18px}.step b{color:var(--teal);font-size:.8rem;letter-spacing:.12em}.step h3{color:var(--navy);margin:8px 0}.step p{color:var(--muted);margin:0;font-size:.95rem}
+    .contact{background:var(--navy);color:white;padding:70px 0}.contact-inner{display:flex;align-items:center;justify-content:space-between;gap:30px}.contact h2{font-size:clamp(2rem,4vw,3rem);line-height:1.12;margin:10px 0}.contact p{color:#cbdcdd;max-width:560px;margin:0}.contact .btn{background:var(--gold);color:#26353a;white-space:nowrap}.contact .btn:hover{background:#f2ca88}
+    footer{background:#0b222c;color:#b9cbcd;padding:25px 0;font-size:.85rem}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footer-brand{color:white;font-weight:800}
+    @media(max-width:900px){.services{grid-template-columns:repeat(2,1fr)}.split{gap:30px}}@media(max-width:640px){.nav{height:68px}nav{gap:14px;font-size:.82rem}nav a:not(.nav-cta){display:none}.nav-cta{padding:10px 14px}.hero{padding:72px 0 80px}.services{grid-template-columns:1fr}.service{min-height:0}.split,.steps{grid-template-columns:1fr}.feature-panel{min-height:260px}.contact-inner{align-items:flex-start;flex-direction:column}section{padding:65px 0}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="Guyway Travel home"><span class="mark">✈</span><span>GUYWAY TRAVEL</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#services">Our Services</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="#contact">Plan Your Trip</a>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-inner">
+        <div class="eyebrow">Guyway Travel Services</div>
+        <h1>Your journey.<br>Made easier.</h1>
+        <p>From the flight that gets you there to the experiences that make it memorable, Guyway Travel helps bring your trip together.</p>
+        <a class="btn" href="#services">Explore our travel services&nbsp; →</a>
+        <div class="hero-note"><span></span> Flights · Stays · Ground transport · Cruises · Excursions</div>
+      </div>
+    </section>
+    <section id="services">
+      <div class="wrap">
+        <div class="section-kicker">Travel support, all in one place</div>
+        <h2 class="section-heading">The bookings you need<br>for the journey ahead.</h2>
+        <p class="intro">Whether you're planning a quick getaway or a longer escape, Guyway Travel Services conducts bookings across five key areas of travel.</p>
+        <div class="services">
+          <article class="service"><div class="service-icon">✈️</div><h3>Airline</h3><p>Flight bookings to help you get where you want to go.</p></article>
+          <article class="service"><div class="service-icon">🏨</div><h3>Hotel</h3><p>Accommodation bookings for your time away.</p></article>
+          <article class="service"><div class="service-icon">🚗</div><h3>Cars</h3><p>Car rental bookings for convenient transportation.</p></article>
+          <article class="service"><div class="service-icon">🛳️</div><h3>Cruise</h3><p>Cruise bookings for a getaway on the water.</p></article>
+          <article class="service"><div class="service-icon">🌴</div><h3>Excursions</h3><p>Activities and experiences to enjoy while at your destination.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="band" id="about">
+      <div class="wrap split">
+        <div>
+          <div class="section-kicker">A smoother way to travel</div>
+          <h2 class="section-heading">More of the trip.<br>Less of the juggling.</h2>
+          <p class="intro">A great trip is made up of more than one booking. Guyway Travel Services brings the essential pieces together, so you can focus on looking forward to the experience.</p>
+          <ul class="checklist">
+            <li><span class="check">✓</span><span>Airline and hotel bookings</span></li>
+            <li><span class="check">✓</span><span>Car rental arrangements</span></li>
+            <li><span class="check">✓</span><span>Cruise bookings</span></li>
+            <li><span class="check">✓</span><span>Excursions at your destination</span></li>
+          </ul>
+        </div>
+        <div class="feature-panel"><strong>Every journey starts with a plan.</strong><small>Let Guyway Travel help with the bookings along the way.</small></div>
+      </div>
+    </section>
+    <section>
+      <div class="wrap">
+        <div class="section-kicker">Getting started</div>
+        <h2 class="section-heading">Your trip, in three steps.</h2>
+        <div class="steps">
+          <div class="step"><b>01 / SHARE</b><h3>Tell us your plans</h3><p>Think about your destination, travel dates and the bookings you need.</p></div>
+          <div class="step"><b>02 / ARRANGE</b><h3>Choose your bookings</h3><p>Identify the airline, hotel, car, cruise or excursion arrangements for your trip.</p></div>
+          <div class="step"><b>03 / GET READY</b><h3>Look forward to going</h3><p>Get your travel plans in order and prepare for the experience ahead.</p></div>
+        </div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="wrap contact-inner">
+        <div><div class="eyebrow">Let's get your journey started</div><h2>Where would you like<br>to go next?</h2><p>Contact Guyway Travel Services to discuss your airline, hotel, car, cruise and destination excursion bookings.</p></div>
+        <a class="btn" href="mailto:">Contact Guyway Travel&nbsp; →</a>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span class="footer-brand">GUYWAY TRAVEL SERVICES</span><span>Airline · Hotel · Cars · Cruise · Excursions</span><span>© <span id="year"></span> Guyway Travel Services</span></div></footer>
+  <script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body>
+</html>
